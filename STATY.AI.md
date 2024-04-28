@@ -33,7 +33,8 @@ Download the app for your operating system from [here](https://netcase.hs-osnabr
 
 **3. Grant Permissions:**  
 Right-click on the folder `staty_ai` and select `New Terminal at Folder`. Then, copy and paste the following command in the Terminal and press Enter:  
-`xattr -dr com.apple.quarantine run_staty_ai` 
+`xattr -dr com.apple.quarantine run_staty_ai`   
+**Note:** This step is necessary because STATY.AI is a Python application, and macOS requires permission to run downloaded applications.
 
 **3. Start the App:**  
 Double-click on `run_staty_ai.exe`. The app will open in your default web browser. It may take a while for everything to load.
@@ -45,7 +46,10 @@ The app also includes a terminal window for Python-related output, giving you a 
 1. Close the terminal window.
 2. Then, close the web browser window.
 
-
+> [!TIP]
+> * 8GB RAM minimum is recommended. Response speed scales with CPU/GPU power.
+> * Expect a slight delay for the first AI response due to initialization.
+> * 'Chat with your data' is an experimental feature with best performance on high-end PCs.
 
 **Keep your AI chat private. Open-source AI, made simple. Download and use LLMs locally.**    
 **Happy chatting with your AI!**

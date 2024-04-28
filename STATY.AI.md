@@ -1,5 +1,3 @@
-# STATY.AI
-
 **STATY.AI lets you download and run open-source Large Language Models (LLMs) locally on your PC with a user-friendly interface.**  
 
 This guide explains how to get started with the STATY.AI portable version. This means you don't need Python installed - everything is bundled in a single folder! When you're done using it, simply delete the folder. 

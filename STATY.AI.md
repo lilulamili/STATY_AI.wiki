@@ -9,8 +9,6 @@ To get started with STATY.AI, you only need to download two things:
 * **Ollama**, a software for managing Large Language Models locally on your PC.  
 * **STATY.AI**, a web App for running open access Large Language Models (LLMs) locally on your PC.
 
-For developers who prefer the source code, the STATY.AI project is available [here](https://github.com/lilulamili/STATY_AI). 
-
 # Windows
 
 **1. Download and Install Ollama:**  
@@ -43,9 +41,16 @@ Double-click on `run_staty_ai.exe`. The app will open in your default web browse
 # Using STATY.AI
 The app also includes a terminal window for Python-related output, giving you a real Python experience.
 
-To Close the App: 
+**To Close the App:** 
 1. Close the terminal window.
 2. Then, close the web browser window.
 
+
+
 **Keep your AI chat private. Open-source AI, made simple. Download and use LLMs locally.**    
 **Happy chatting with your AI!**
+
+**STATY.AI source code:** For developers who prefer the source code, the STATY.AI project is available [here](https://github.com/lilulamili/STATY_AI). 
+
+
+

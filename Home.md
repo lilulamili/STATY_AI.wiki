@@ -22,7 +22,7 @@ Download the app for your operating system from [here](https://netcase.hs-osnabr
 > [!TIP]
 > For faster extraction, right-click on the downloaded file and select "7-Zip" -> "Extract Here". If you don't have 7-Zip, you can download it for free from 7-Zip: https://7-zip.de/. Extracting with 7-Zip should take about 2 minutes.
 
-**3. Start the App:** 
+**3. Start the App:**  
 Double-click on `run_staty_ai.exe`. Windows may display a blue window warning you about the app. Don't worry, this is because it's a Python application. Click on "More information" and then "Run anyway" to proceed. The app will open in your default web browser. It may take a while for everything to load.
 
 ## macOS
@@ -33,11 +33,11 @@ Download and install Ollama from https://ollama.com.
 **2. Download the STATY.AI App:**   
 Download the app for your operating system from [here](https://netcase.hs-osnabrueck.de/index.php/s/7T4dQJhPnOiemgx). 
 
-**3. Grant Permissions**
-Right-click on the folder `staty_ai` and select `New Terminal at Folder`. TThen, copy and paste the following command in the Terminal and press Enter:
+**3. Grant Permissions:**  
+Right-click on the folder `staty_ai` and select `New Terminal at Folder`. Then, copy and paste the following command in the Terminal and press Enter:  
 `xattr -dr com.apple.quarantine run_staty_ai` 
 
-**3. Start the App**
+**3. Start the App:**  
 Double-click on `run_staty_ai.exe`. The app will open in your default web browser. It may take a while for everything to load.
 
 ## Using STATY.AI

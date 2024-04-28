@@ -51,7 +51,6 @@ The app also includes a terminal window for Python-related output, giving you a 
 > * Expect a slight delay for the first AI response due to initialization.
 > * 'Chat with your data' is an experimental feature with best performance on high-end PCs.
 
-**Keep your AI chat private. Open-source AI, made simple. Download and use LLMs locally.**    
 **Happy chatting with your AI!**
 
 **STATY.AI source code:** For developers who prefer the source code, the STATY.AI project is available [here](https://github.com/lilulamili/STATY_AI). 

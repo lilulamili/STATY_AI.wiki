@@ -36,7 +36,7 @@ Right-click on the folder `staty_ai` and select `New Terminal at Folder`. Then, 
 `xattr -dr com.apple.quarantine run_staty_ai`   
 **Note:** This step is necessary because STATY.AI is a Python application, and macOS requires permission to run downloaded applications.
 
-**3. Start the App:**  
+**4. Start the App:**  
 Double-click on `run_staty_ai.exe`. The app will open in your default web browser. It may take a while for everything to load.
 
 # Using STATY.AI
